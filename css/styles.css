@@ -160,6 +160,12 @@ background-color: #2e2f42;
 padding: 188px 0;
 text-align: center;
 justify-content: center;
+background-image: linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)), url(../images/peopleoffice\ 1.jpg); 
+max-width: 440px;
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+background-color: 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .hero-text {
