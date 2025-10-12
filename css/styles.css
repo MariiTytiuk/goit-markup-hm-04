@@ -453,11 +453,11 @@ color: #434455;
     color: #fff;
 }
 
-.footer-text .social-link {
+.page-footer .social-link {
     gap: 16px
 }
 
-.footer-text .social-link:hover,
-.footer-text .social-link:focus {
+.page-footer .social-link:hover,
+.page-footer .social-link:focus {
     background-color: #31d0aa;
 }
