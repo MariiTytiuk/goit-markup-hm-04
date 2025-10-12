@@ -461,3 +461,11 @@ color: #434455;
 .page-footer .social-link:focus {
     background-color: #31d0aa;
 }
+
+.footer-page-text {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #f4f4fd;
+    width: 264px;
+}
