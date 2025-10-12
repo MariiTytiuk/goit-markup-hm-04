@@ -375,7 +375,7 @@ max-width: 264px;
     background-color: #404bbf;
 }
 
-.social-ocon {
+.social-icon {
     fill: #f4f4fd;
 }
 
@@ -451,6 +451,7 @@ color: #434455;
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #fff;
+    gap: 16px;
 }
 
 .page-footer .social-link {
@@ -468,4 +469,5 @@ color: #434455;
     letter-spacing: 0.02em;
     color: #f4f4fd;
     width: 264px;
+    margin-right: 120px;
 }
