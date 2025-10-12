@@ -437,3 +437,27 @@ color: #434455;
     display: inline-block;
     margin-bottom: 16px;
 }
+
+.social-media {
+    display: flex;
+    align-items: baseline;
+    margin-right: 120px;
+}
+
+.social-text {
+    font-weight: 500;
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #fff;
+}
+
+.footer-text .social-link {
+    gap: 16px
+}
+
+.footer-text .social-link:hover,
+.footer-text .social-link:focus {
+    background-color: #31d0aa;
+}
