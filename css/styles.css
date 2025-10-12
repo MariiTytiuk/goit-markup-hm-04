@@ -478,3 +478,9 @@ color: #434455;
     align-items: baseline;
 }
 
+.social-icon-footer {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 16px;
+}
